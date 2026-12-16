@@ -1,0 +1,20 @@
+{
+  "name": "vibetool-audio-api",
+  "owner": {
+    "name": "Abu Sayed",
+    "url": "https://vibetool.org"
+  },
+  "plugins": [
+    {
+      "name": "vibetool-audio-api",
+      "source": "./",
+      "description": "Agent skill and MCP server for the VibeTool AI Audio Generator API: text to speech with your own plan and API key.",
+      "version": "1.0.0",
+      "category": "development",
+      "homepage": "https://app.vibetool.org/mcp"
+    }
+  ],
+  "metadata": {
+    "description": "Text-to-speech API with many voices and models, and your own cloned voices."
+  }
+}

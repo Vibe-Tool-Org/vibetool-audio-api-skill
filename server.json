@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "org.vibetool.app/audio-api",
+  "title": "VibeTool AI Audio Generator API",
+  "description": "Turn text into speech with your VibeTool plan and API key from an AI agent.",
+  "version": "1.0.0",
+  "websiteUrl": "https://app.vibetool.org/mcp",
+  "icons": [
+    {
+      "src": "https://app.vibetool.org/brand/mcp-icons/audio.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.vibetool.org/mcp/audio",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Your AI Audio Generator API API key from the dashboard (tab API keys & usage), as: Bearer vt_...",
+          "isRequired": true,
+          "isSecret": true,
+          "placeholder": "Bearer vt_..."
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/Vibe-Tool-Org/vibetool-audio-api-skill",
+    "source": "github"
+  }
+}
