@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "vibetool-audio": {
+      "serverUrl": "https://app.vibetool.org/mcp/audio",
+      "headers": {
+        "Authorization": "Bearer ${VIBETOOL_API_KEY}"
+      },
+      "variables": [
+        {
+          "name": "VIBETOOL_API_KEY",
+          "title": "VibeTool AI Audio Generator API key",
+          "description": "Your own key (starts with vt_). Stored by Antigravity, never sent anywhere except app.vibetool.org.",
+          "link": "https://app.vibetool.org/dashboard/ai-audio-generator-api"
+        }
+      ]
+    }
+  }
+}

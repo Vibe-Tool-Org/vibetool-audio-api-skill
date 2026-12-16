@@ -1,0 +1,20 @@
+{
+  "name": "vibetool-audio-api",
+  "displayName": "VibeTool AI Audio Generator API",
+  "version": "1.0.0",
+  "description": "Agent skill and MCP server for the VibeTool AI Audio Generator API: text to speech with your own plan and API key.",
+  "author": {
+    "name": "VibeTool",
+    "url": "https://vibetool.org"
+  },
+  "homepage": "https://app.vibetool.org/mcp",
+  "repository": "https://github.com/Vibe-Tool-Org/vibetool-audio-api-skill",
+  "license": "MIT",
+  "keywords": [
+    "text to speech",
+    "voice",
+    "narration",
+    "mcp",
+    "api"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "vibetool-audio": {
+      "type": "http",
+      "url": "https://app.vibetool.org/mcp/audio",
+      "headers": {
+        "Authorization": "Bearer ${VIBETOOL_API_KEY}"
+      }
+    }
+  }
+}
