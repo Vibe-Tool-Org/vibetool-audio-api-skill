@@ -14,7 +14,7 @@ Text to speech with many voices and models, including the customer's own cloned 
 
 ## Step 0: get access without exposing the key
 
-1. Ask for the key only through the customer's usual secret route: an environment variable such as `VIBETOOL_API_KEY`, a git-ignored `.env`, or the MCP client's own header setting. Do not ask them to paste it into the chat. Never print it, log it or write it into a committed file.
+1. Ask for the key only through the customer's usual secret route: the sign-in window the client opens (OAuth), or the MCP client's own header setting. Do not ask them to paste it into the chat. Never print it, log it or write it into a committed file.
 2. No key yet? The customer needs an active plan, then: dashboard, tab "API keys & usage", "Generate API Key". It is shown once. "Regenerate" replaces the old key. Agents cannot do this.
 3. Prefer the MCP tools when the `vibetool-audio` server is connected (see `references/mcp.md`). Otherwise use the REST API (`references/rest-api.md`).
 

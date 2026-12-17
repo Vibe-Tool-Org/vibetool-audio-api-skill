@@ -30,7 +30,7 @@ As a Claude Code plugin (skill and MCP server together):
 /plugin install vibetool-audio-api@vibetool-audio-api
 ```
 
-Claude Code asks for your API key when you enable the plugin and keeps it as a secret setting.
+Claude Code opens a VibeTool page the first time it connects: sign in and click Allow. No key is needed.
 
 ## Connect the MCP server
 
@@ -38,7 +38,7 @@ Claude Code:
 
 ```bash
 claude mcp add --transport http vibetool-audio https://app.vibetool.org/mcp/audio \
-  --header "Authorization: Bearer $VIBETOOL_API_KEY"
+  --header "Authorization: Bearer YOUR_VIBETOOL_API_KEY"
 ```
 
 Cursor, VS Code and Codex: https://app.vibetool.org/mcp
@@ -66,8 +66,10 @@ MIT. See `LICENSE`.
 
 ## Antigravity and Grok Build
 
-This repository is also an Antigravity plugin (`plugin.json` and `mcp_config.json` at the root) and a Grok Build plugin (the `grok/` folder, which reads your key from an environment variable).
 
 Clone it into `~/.gemini/config/plugins/` (or `.agents/plugins/` inside a workspace), or install it from a local folder with `agy plugin install ./folder`.
 
-Antigravity asks for your own key when you enable the plugin and stores it locally.
+
+## Sign in
+
+The plugin needs no key. The first time Claude connects, a VibeTool page opens in your browser: sign in and click Allow. You can disconnect at any time from your VibeTool account.

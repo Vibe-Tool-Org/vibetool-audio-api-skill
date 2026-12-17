@@ -1,7 +1,7 @@
 {
   "name": "vibetool-audio-api",
   "description": "Agent skill and MCP server for the VibeTool AI Audio Generator API: text to speech with your own plan and API key.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": {
     "name": "Abu Sayed",
     "url": "https://vibetool.org"
@@ -17,14 +17,6 @@
   ],
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://app.vibetool.org/privacy",
-  "userConfig": {
-    "api_key": {
-      "type": "string",
-      "title": "VibeTool API key",
-      "description": "Your AI Audio Generator API API key: open the product dashboard (https://app.vibetool.org/dashboard/ai-audio-generator-api), tab \"API keys & usage\", Generate API Key. It starts with vt_.",
-      "sensitive": true
-    }
-  },
   "displayName": "VibeTool AI Audio Generator API",
   "repository": "https://github.com/Vibe-Tool-Org/vibetool-audio-api-skill",
   "supportUrl": "https://app.vibetool.org/contact",

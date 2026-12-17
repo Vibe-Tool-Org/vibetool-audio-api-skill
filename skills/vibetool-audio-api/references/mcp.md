@@ -4,12 +4,10 @@ Address: `https://app.vibetool.org/mcp/audio`. Plain HTTP POST, JSON-RPC, no ses
 
 ```bash
 # Claude Code
-claude mcp add --transport http vibetool-audio https://app.vibetool.org/mcp/audio --header "Authorization: Bearer $VIBETOOL_API_KEY"
+claude mcp add --transport http vibetool-audio https://app.vibetool.org/mcp/audio --header "Authorization: Bearer YOUR_VIBETOOL_API_KEY"
 ```
 
-Cursor (`~/.cursor/mcp.json`): `{"mcpServers":{"vibetool-audio":{"url":"https://app.vibetool.org/mcp/audio","headers":{"Authorization":"Bearer ${env:VIBETOOL_API_KEY}"}}}}`
-
-Codex (`~/.codex/config.toml`): `[mcp_servers.vibetool-audio]` with `url = "https://app.vibetool.org/mcp/audio"` and `bearer_token_env_var = "VIBETOOL_API_KEY"`.
+Cursor (`~/.cursor/mcp.json`): `{"mcpServers":{"vibetool-audio":{"url":"https://app.vibetool.org/mcp/audio","headers":{"Authorization":"Bearer YOUR_VIBETOOL_API_KEY"}}}}`
 
 The Claude Code plugin (`/plugin marketplace add Vibe-Tool-Org/vibetool-audio-api-skill`, then `/plugin install vibetool-audio-api@vibetool-audio-api`) adds the skill and the connection and asks for the key once.
 

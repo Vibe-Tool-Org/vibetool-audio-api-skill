@@ -16,7 +16,7 @@ Base `https://app.vibetool.org`. Auth: `Authorization: Bearer vt_...` or `X-Vibe
 Body: `text` (required, 1 to 5000), `voice_id`, `model_id`, `stability` (0 to 1), `similarity_boost` (0 to 1), `download` (true returns the MP3 bytes instead of JSON).
 
 ```bash
-curl -X POST https://app.vibetool.org/api/v1/text-to-speech   -H "Authorization: Bearer $VIBETOOL_API_KEY" -H "Content-Type: application/json"   -d '{"text":"Welcome back to the channel.","voice_id":"pNInz6obpgDQGcFmaJgB","model_id":"eleven_turbo_v2_5"}'
+curl -X POST https://app.vibetool.org/api/v1/text-to-speech   -H "Authorization: Bearer YOUR_VIBETOOL_API_KEY" -H "Content-Type: application/json"   -d '{"text":"Welcome back to the channel.","voice_id":"pNInz6obpgDQGcFmaJgB","model_id":"eleven_turbo_v2_5"}'
 ```
 
 Response `201`: `{"ok":true,"id":1,"url":"...","audio_url":"...","voice":"...","model":"...","media":{...}}`. Failures: `{"ok":false,"error":"..."}`.
@@ -24,7 +24,7 @@ Response `201`: `{"ok":true,"id":1,"url":"...","audio_url":"...","voice":"...","
 ```python
 import os, requests
 r = requests.post("https://app.vibetool.org/api/v1/text-to-speech",
-    headers={"Authorization": "Bearer " + os.environ["VIBETOOL_API_KEY"]},
+    headers={"Authorization": "Bearer " + "YOUR_VIBETOOL_API_KEY"},
     json={"text": "Welcome back to the channel.", "model_id": "eleven_turbo_v2_5"}, timeout=60)
 data = r.json()
 if not data.get("ok"): raise RuntimeError(data.get("error"))
