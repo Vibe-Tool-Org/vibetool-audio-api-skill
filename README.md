@@ -1,5 +1,7 @@
 # VibeTool AI Audio Generator API: agent skill and MCP server
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/vibe-tool-org/vibetool-audio-api-skill)](https://m8ven.ai/mcp/vibe-tool-org/vibetool-audio-api-skill?s=readme)
+
 [AI Audio Generator API](https://app.vibetool.org/ai-audio-generator-api) is part of [VibeTool](https://app.vibetool.org). Text-to-speech API with many voices and models, and your own cloned voices.
 
 This repository holds what an AI agent needs to use it with your own plan:
